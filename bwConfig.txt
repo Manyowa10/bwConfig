@@ -1,0 +1,3 @@
+#configuration file for Big Wig Electronics
+# creating by Manyowa Malete Johannes - 06 February 2026
+timeout=45
